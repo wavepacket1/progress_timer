@@ -14,7 +14,7 @@
     "testEnvironment": "jsdom"
   },
   "dependencies": {
-    "next": "15.5.18",
+    "next": "15.5.31",
     "react": "^18",
     "react-dom": "^18"
   },
